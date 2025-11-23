@@ -1,0 +1,51 @@
+:root {
+  color-scheme: dark;
+  --bg-dark: #0f0603;
+  --bg-accent: #2d160d;
+  --golden: #ffd37a;
+  --muted: rgba(255, 255, 255, 0.7);
+  --boy-jacket: #3b2a21;
+  --boy-shirt: #d69b6c;
+  --wise-robes: #967e5e;
+  --judger-base: rgba(40, 22, 16, 0.8);
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('https://rsms.me/inter/font-files/Inter-Regular.woff2?v=3.19') format('woff2');
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: radial-gradient(circle at top, rgba(255, 209, 128, 0.05), rgba(12, 6, 3, 0.92) 60%), linear-gradient(160deg, #180b06 0%, #0b0503 55%, #1c0e07 100%);
+  min-height: 100vh;
+  color: #fef9f3;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at 50% 25%, rgba(255, 231, 188, 0.11), transparent 55%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+button {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
